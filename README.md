@@ -86,7 +86,6 @@ yet. Search the file for `class="ph"` to find them all. As at handover:
 - Registrar accreditation status, supervision detail, housing and internet on
   the work with us page, and Dr Folorunsho's direct email
 - Whether the busy licence renewal window really is November to January
-- Confirmation of Wycheproof's Distribution Priority Area status
 
 ## Facts to verify before this goes live
 
