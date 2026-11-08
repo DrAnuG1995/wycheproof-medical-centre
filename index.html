@@ -139,6 +139,8 @@ thead th{background:var(--sunk);font-size:15px;font-weight:700;letter-spacing:0.
 tbody tr:last-child td{border-bottom:0}
 td b{display:block;font-family:Literata,Georgia,serif;font-size:21px;margin-bottom:4px}
 td small{display:block;color:var(--muted);font-size:17px;line-height:1.5}
+.feetable{min-width:0;table-layout:fixed}
+.feetable th,.feetable td{padding:12px}
 .ph{color:var(--wheat-dark);font-weight:700}
 .num{font-variant-numeric:lining-nums;white-space:nowrap}
 .ondark .ph,footer .ph{color:var(--wheat-pale)}
@@ -308,7 +310,7 @@ footer .deflist span:last-child{color:#BFD2E8}
           </a>
           <a class="btn btn-ghost btn-lg" href="#/appointments">Request an appointment online</a>
         </div>
-        <p style="margin-top:20px;font-size:18px;color:var(--muted)">Ringing is quickest. You will have a time before you hang up. Online requests are not confirmed bookings; reception rings you back within 30 minutes while we are open, or first thing the next working day if you send it after we close.</p>
+        <p style="margin-top:20px;font-size:18px;color:var(--muted)">Ringing is quickest. You will have a time before you hang up. Online requests are not confirmed bookings; reception rings you back, usually within 30 minutes while we are open, or first thing the next working day if you send it after we close.</p>
       </div>
       <div style="background:var(--green);color:#fff;padding:32px">
         <p class="eyebrow" style="color:var(--wheat-pale);margin-bottom:14px">Need something else?</p>
@@ -401,7 +403,7 @@ footer .deflist span:last-child{color:#BFD2E8}
       <div style="background:var(--surface);border:3px solid var(--ink);padding:30px 32px">
         <p class="eyebrow" style="margin-bottom:12px">Any hour &middot; we ring you back</p>
         <h2 style="font-size:30px;margin-bottom:10px">Send a request</h2>
-        <p>Tell us what you need and when suits. Reception rings you back to settle a time, <strong>within 30 minutes</strong> while we are open. Send it after we close and we will ring first thing the next working day.</p>
+        <p>Tell us what you need and when suits. Reception rings you back to settle a time, <strong>usually within 30 minutes</strong> while we are open. Send it after we close and we will ring first thing the next working day.</p>
         <p style="margin:0;font-weight:700;color:var(--red)">This is a request, not a booking. Nothing is held until we call.</p>
       </div>
     </div>
@@ -491,7 +493,7 @@ footer .deflist span:last-child{color:#BFD2E8}
             <b>Please do not describe symptoms here.</b>
             <p>This form is for arranging a time only, and it is not a secure or monitored way to send medical information. Tell the doctor about your problem at the appointment. If something is urgent, ring us. Do not wait for a reply.</p>
           </div>
-          <p class="formnote">When you press send, these details are emailed to reception through an online form service.</p>
+          <p class="formnote">When you press send, these details are emailed to reception through an online form service. <a href="#/privacy">Privacy policy</a></p>
           <div class="hp" aria-hidden="true"><label for="hp1">Leave this empty</label><input id="hp1" type="text" tabindex="-1" autocomplete="off"></div>
           <div class="row">
             <button class="btn btn-primary btn-lg" id="submitreq">Send this request</button>
@@ -505,7 +507,7 @@ footer .deflist span:last-child{color:#BFD2E8}
           <div class="done">
             <div class="tick"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
             <h2>Your request is with reception.</h2>
-            <p style="font-size:20px">We will ring <strong id="donephone">the number you gave us</strong> to settle a time, <strong>within 30 minutes</strong> while we are open. If you sent this after we closed, we will ring first thing the next working day. You do not need to do anything else.</p>
+            <p style="font-size:20px">We will ring <strong id="donephone">the number you gave us</strong> to settle a time, <strong>usually within 30 minutes</strong> while we are open. If you sent this after we closed, we will ring first thing the next working day. You do not need to do anything else.</p>
             <div style="background:var(--ground);border-left:5px solid var(--red);padding:20px 24px;margin:24px 0">
               <p style="margin:0"><strong>You do not have an appointment yet.</strong> Nothing is held in the book until we speak to you. If things get worse in the meantime, ring us on <span><span class="num">03 5493 7672</span></span>, or <span class="num">000</span> if it is serious.</p>
             </div>
@@ -894,7 +896,7 @@ footer .deflist span:last-child{color:#BFD2E8}
       <div class="card"><h3>Repeat prescriptions</h3><p>Ask as soon as you have 5 working days of tablets left, not on the last one. Some medications need a consultation before we can repeat them, which is not us being difficult, it is a condition of prescribing them safely.</p></div>
       <div class="card"><h3>Referrals</h3><p>Referrals need a consultation. We cannot backdate them, and specialists will not accept one that has expired.</p></div>
       <div class="card"><h3>How we communicate</h3><p>We return phone calls within 24 hours. Email and web forms are <strong>not</strong> monitored for anything clinical or urgent. If it matters today, ring us.</p></div>
-      <div class="card"><h3>Your health information</h3><p>We handle your records under the Privacy Act and the Australian Privacy Principles. You can ask to see your record or have a copy sent elsewhere. Our full written privacy policy is being finalised and will be published here. Until then, ask at reception or ring us on <strong><span class="num">03 5493 7672</span></strong> if you want to know how your information is handled.</p></div>
+      <div class="card"><h3>Your health information</h3><p>We handle your records under the Privacy Act and the Australian Privacy Principles. You can ask to see your record or have a copy sent elsewhere. <a href="#/privacy">Read our privacy policy</a>, or ask at reception for a free printed copy.</p></div>
       <div class="card"><h3>Reminders and registers</h3><p>We send reminders for things like cervical screening, immunisations and diabetes checks, and we participate in national registers. Tell us if you would rather not receive them.</p></div>
       <div class="card" style="grid-column:1/-1"><h3>Feedback, compliments and complaints</h3>
         <div class="split" style="gap:32px;align-items:start">
@@ -1024,6 +1026,265 @@ footer .deflist span:last-child{color:#BFD2E8}
   </div>
 </section>
 
+<!-- ============================= PRIVACY POLICY ============================= -->
+<section class="page" data-route="privacy" hidden>
+  <div class="wrap lede">
+    <p class="eyebrow">Your information</p>
+    <h1>Privacy policy</h1>
+
+    <h2 style="margin-top:36px">1. About this policy</h2>
+    <p>Wycheproof Medical Centre keeps your personal and health information private and uses it only to care for you and run the practice. This policy explains what we collect, why, who we share it with, how we protect it, and how you can see or correct it.</p>
+    <p>The practice is operated by Jo-aden Pty Ltd (ABN 33 625 387 608), trading as Wycheproof Medical Centre. In this policy, "we", "us" and "our" mean the practice and everyone who works in it, including doctors, nurses, reception and administration staff.</p>
+    <p>We follow the Privacy Act 1988 (Cth) and the Australian Privacy Principles, and the Health Records Act 2001 (Vic) and its Health Privacy Principles. Everyone who works here, including students and contractors, is bound by confidentiality.</p>
+    <p>This policy applies to patients, carers and emergency contacts, people who contact us or use our website, and people who apply to work with us.</p>
+
+    <h2 style="margin-top:36px">2. What information we collect</h2>
+    <p>We collect the information we need to look after your health safely. For patients this usually includes:</p>
+    <ul>
+      <li>your name, date of birth, address, phone number and email address</li>
+      <li>your Medicare, DVA, pension or concession card details, and your Individual Healthcare Identifier</li>
+      <li>next of kin, emergency contact, carer or guardian details</li>
+      <li>your medical history, medicines, allergies, test results, specialist and hospital letters, family history, and lifestyle information relevant to your care</li>
+      <li>whether you identify as Aboriginal or Torres Strait Islander, the language you speak, and whether you need an interpreter</li>
+      <li>employer, insurer or WorkSafe claim details when a consultation or medical is work related or paid for by someone else</li>
+      <li>payment details when you pay for a service that is not bulk billed</li>
+    </ul>
+    <p>Health information is sensitive information under privacy law. We collect it with your consent, which you usually give by registering and attending, or where the law allows it.</p>
+    <p>For people who are not patients, such as job applicants, locums, contractors and suppliers, we collect contact details and what we need to manage that relationship, such as qualifications, registration and references.</p>
+    <p>If you do not give us the information we ask for, we may not be able to treat you safely, claim Medicare for you, or provide the service you want.</p>
+
+    <h2 style="margin-top:36px">3. How we collect it</h2>
+    <p>We collect information from you directly wherever we can:</p>
+    <ul>
+      <li>at reception when you register as a new patient, and at each visit</li>
+      <li>during consultations in person, by phone or by video, and when we visit you at home or at Grandview Lodge</li>
+      <li>when you ring, write, email or use the forms on our website</li>
+    </ul>
+    <p>Sometimes we collect information from other people, when it is needed for your care or it is not practical to get it from you:</p>
+    <ul>
+      <li>your previous GP, specialists, hospitals, pathology and imaging providers</li>
+      <li>Grandview Lodge staff and East Wimmera Health Service, for residents and patients whose care we share</li>
+      <li>your carer, guardian or a family member, with your agreement or when you cannot give it yourself</li>
+      <li>Services Australia (Medicare), the Department of Veterans' Affairs and My Health Record</li>
+      <li>WorkSafe Victoria, your employer or an insurer, for work-related or insurance consultations</li>
+    </ul>
+    <p>We do not make our own audio or video recordings of consultations. Where a doctor uses an AI scribe, section 5 explains how the audio is handled, and we ask you first.</p>
+
+    <h2 style="margin-top:36px">4. How we use it and who we share it with</h2>
+    <p>We use your information to provide your health care and to run the practice that provides it. This includes:</p>
+    <ul>
+      <li>diagnosing, treating and managing your health, and planning ongoing care with you</li>
+      <li>writing referrals, prescriptions, certificates and reports</li>
+      <li>claiming Medicare and DVA benefits, and billing for services that are not bulk billed</li>
+      <li>registering you with MyMedicare when you agree to it</li>
+      <li>sending reminders and recalls, for example for cervical screening, immunisations and chronic disease reviews</li>
+      <li>meeting our legal and accreditation obligations, quality improvement and clinical audit</li>
+      <li>handling complaints, and notifying our insurers and medical defence organisation when we need to</li>
+    </ul>
+    <p>We share your information only with those who need it for these purposes:</p>
+    <ul>
+      <li>other health professionals involved in your care, such as specialists, hospitals, allied health, pathology, imaging and after hours services</li>
+      <li>the cardiac sonographer and cardiologist who provide our echocardiogram service, if you have that scan</li>
+      <li>Grandview Lodge and East Wimmera Health Service, for shared care of residents and patients</li>
+      <li>My Health Record, unless you have opted out or ask us not to upload a particular document</li>
+      <li>registers we are required or allowed to report to, such as the Australian Immunisation Register, the National Cancer Screening Register, and notifiable conditions reported to the Victorian Department of Health</li>
+      <li>Services Australia, DVA and WorkSafe Victoria, to process claims</li>
+      <li>your employer or insurer, only for a medical they arranged or paid for, and only the report you agreed to</li>
+      <li>service providers who help us run the practice, who must keep it confidential (named in sections 5, 7, 8 and 10)</li>
+      <li>anyone else where the law requires or permits it, for example to lessen a serious threat to someone's life, health or safety, or to comply with a court order or subpoena</li>
+    </ul>
+    <p><strong>Becoming a teaching practice.</strong> Dr Joseph Folorunsho (Jo) is an accredited supervisor of GP registrars, and the practice is working towards accreditation to train them. Once that is in place, registrars may see patients here under supervision, and supervising doctors may discuss your care with them. Medical and nursing students may sit in on consultations only with your permission, and you can say no at any time without it affecting your care.</p>
+    <p>During accreditation, surveyors may review a sample of records under strict confidentiality. Tell us if you would rather your record was not included.</p>
+    <p>We never sell your information or share it for anyone else's marketing.</p>
+
+    <h2 style="margin-top:36px">5. AI scribes, dictation and other technology</h2>
+    <p>Some of our doctors use an AI scribe, either Heidi or VoiceBox Scribe, to help write consultation notes, and only with your agreement. The scribe listens to the consultation and drafts a note. Your doctor checks, corrects and approves every note before it goes into your record, and stays responsible for it. We ask before a scribe is used. You can say no, or ask for it to be switched off at any point, and your care will not change. <a href="#/ai-scribe">More about AI scribes and your consent</a></p>
+    <ul>
+      <li><strong>Heidi</strong> (Heidi Health): no audio recording is kept. The transcript and draft note are deleted from Heidi after 30 days. Heidi Health states that it uses local data storage for clinics in Australia, that it does not sell patient data, and that companies processing data for it must delete it straight away and cannot use it for training.</li>
+      <li><strong>VoiceBox Scribe</strong> (Avant Practice Solutions): the consultation is recorded, and the recording is typically kept for up to six weeks and then deleted. Data is held in Microsoft Azure data centres in Australia and is not used to train AI.</li>
+    </ul>
+    <p><strong>Letters and dictation.</strong> After your appointment your doctor may dictate letters about you using VoiceBox Live, which records your doctor's voice and turns it into text. Occasionally a letter may instead be typed from dictation through VoiceBox Dictate, by one of our staff or a member of VoiceBox's Australian proofreading team, who keep it confidential. These recordings are held in Microsoft Azure data centres in Australia, typically kept for up to six weeks and then deleted, and are not used to train AI.</p>
+    <p><strong>Automated decisions.</strong> No decision about you is made by a computer program alone. Our clinical software flags when you are due for a recall or screening and warns about possible medicine interactions or allergies, and AI scribes draft consultation notes. These programs use information such as your age, sex, conditions, medicines, allergies, test results and screening history. A doctor, nurse or staff member reviews what they produce before anything is decided.</p>
+
+    <h2 style="margin-top:36px">6. How we contact you</h2>
+    <p>We use the phone number, address and email you give us to contact you about your care, including appointments, results, reminders and recalls.</p>
+    <ul>
+      <li><strong>Urgent results:</strong> we ring you.</li>
+      <li><strong>Non-urgent results:</strong> we send a text saying your results are ready, never the result itself. If we hear nothing, we text twice more and then write to you by registered post.</li>
+      <li><strong>We do not give test results by text or email.</strong></li>
+      <li><strong>Reminders and recalls:</strong> by text, phone or post. Tell us if you would rather not receive them.</li>
+      <li><strong>Video consultations:</strong> we text a link to your mobile through HotDoc or Coviu.</li>
+    </ul>
+    <p>If someone else can see your messages, for example on a shared phone or email account, give us contact details only you use, or tell us not to leave messages.</p>
+    <p>Email and our website forms are not monitored for clinical or urgent matters, and ordinary email is not fully secure. If it matters today, ring <span class="num">03 5493 7672</span>. Please keep your contact details up to date.</p>
+
+    <h2 style="margin-top:36px">7. How we store and protect it</h2>
+    <p>Your record is held electronically in Best Practice clinical software, on systems hosted for the practice by <span class="ph">[IT provider name; confirm the data is stored in Australia]</span>. Paper documents we receive are scanned into your record and then securely destroyed.</p>
+    <p>Video consultations use HotDoc Telehealth Video (HotDoc Online Pty Ltd) or Coviu (Coviu Global Pty Ltd), through Best Practice. Both store data in Australia using Amazon Web Services.</p>
+    <p>We protect your information by:</p>
+    <ul>
+      <li>giving every staff member their own login, using multi-factor authentication, and limiting access to what each role needs</li>
+      <li>using encryption, up-to-date software, firewalls and regular backups</li>
+      <li>requiring confidentiality agreements and privacy training for all staff, students and contractors</li>
+      <li>keeping screens, paperwork and conversations at reception out of public view and earshot</li>
+    </ul>
+    <p><strong>How long we keep it.</strong> As the Health Records Act 2001 (Vic) requires, we keep health records for at least 7 years after your last visit, or, if you were under 18, until you turn 25, whichever is later. After that we securely destroy or permanently de-identify them, and keep a note of what was destroyed and when.</p>
+    <p><strong>Data breaches.</strong> If your information is involved in a data breach likely to cause you serious harm, we will tell you and the Office of the Australian Information Commissioner, as the Notifiable Data Breaches scheme requires.</p>
+
+    <h2 style="margin-top:36px">8. Information held outside Australia</h2>
+    <p>Some everyday business tools may store or process information on servers outside Australia, including in the United States. When we use a provider like this, we take reasonable steps to make sure it protects your information to the standard Australian privacy law requires.</p>
+    <ul>
+      <li><strong>Google Workspace</strong>, our email service. Website requests and enquiries arrive in our reception mailbox. We do not send test results by email.</li>
+      <li><strong>Formspree</strong>, a United States company, which passes website form submissions to our reception email (see section 10).</li>
+      <li><strong>Vercel</strong>, our website host, which handles the technical information described in section 10.</li>
+      <li><strong>Practice Hub</strong>, which runs our feedback form. <span class="ph">[Confirm where Practice Hub stores data]</span></li>
+    </ul>
+
+    <h2 style="margin-top:36px">9. Seeing, correcting and transferring your records</h2>
+    <p>You can ask to see your record or get a copy of it. Ask at reception or write to the practice manager, and we may ask you to confirm your identity first.</p>
+    <ul>
+      <li>We respond as soon as we can, usually within 30 days.</li>
+      <li>A doctor can go through the record with you, which helps with medical terms.</li>
+      <li>There is no charge for a copy of your own record.</li>
+      <li>In limited cases the law lets us refuse access, for example where giving it would pose a serious threat to someone's life or health, or unreasonably affect someone else's privacy. If we refuse, we tell you why in writing and how to complain.</li>
+    </ul>
+    <p><strong>Correcting your information.</strong> If you think something we hold is wrong, out of date or incomplete, tell us and we will fix it. Clinical information is corrected by your doctor. If we disagree that it is wrong, we tell you why in writing and, if you ask, add a note to your record setting out what you believe is correct.</p>
+    <p><strong>Moving practices.</strong> Ask your new practice to request your records, or ask us directly. We send a copy or a summary to your new practice, usually within 30 days. Transferring records to or from this practice is free.</p>
+
+    <h2 style="margin-top:36px">10. Our website</h2>
+    <p>Our website, wycheproofmedicalcentre.com.au, collects only what you choose to send us and does not track you for advertising.</p>
+    <ul>
+      <li><strong>Appointment requests and enquiries.</strong> The forms collect your name, date of birth, phone number, preferred times and anything you write. Formspree, a United States company, receives them and emails them to reception so we can ring you back. Please do not include detailed medical information.</li>
+      <li><strong>Feedback form.</strong> The feedback QR code and button open a form run by Practice Hub. You do not have to give your name.</li>
+      <li><strong>Cookies and analytics.</strong> The website does not use advertising cookies, tracking pixels or analytics.</li>
+      <li><strong>Fonts.</strong> Our fonts load from Google Fonts, so Google receives your device's IP address when a page opens, as happens on most websites.</li>
+      <li><strong>Hosting.</strong> Our website host, Vercel, processes technical information such as your IP address and browser type to deliver the site and keep it secure, on servers that may be outside Australia.</li>
+    </ul>
+    <p>Websites we link to have their own privacy policies, and this policy does not cover them.</p>
+
+    <h2 style="margin-top:36px">11. Staying anonymous</h2>
+    <p>You can ask us general questions without giving your name. For medical care we usually need to know who you are, because safe treatment, prescribing, referrals and Medicare claims depend on an accurate record.</p>
+
+    <h2 style="margin-top:36px">12. Questions and complaints</h2>
+    <p>If you have a question about privacy, or think we have mishandled your information, contact our privacy officer first. We aim to respond within 30 days.</p>
+    <p><strong>Privacy Officer:</strong> Georgina Morrison, Practice Manager</p>
+    <ul>
+      <li>In person: 23 Grandview Street, Wycheproof VIC 3527</li>
+      <li>By post: PO Box 5, Wycheproof VIC 3527</li>
+      <li>Phone <span class="num">03 5493 7672</span>, fax <span class="num">03 5493 7722</span></li>
+      <li>Email reception@wycheproofmedicalcentre.com.au</li>
+      <li>Or scan the feedback QR code on the front door, in the waiting area or at reception</li>
+    </ul>
+    <p>If you are not satisfied with our response, you can contact:</p>
+    <ul>
+      <li>the Health Complaints Commissioner (Victoria) on <span class="num">1300 582 113</span> or at hcc.vic.gov.au</li>
+      <li>the Office of the Australian Information Commissioner on <span class="num">1300 363 992</span> or at oaic.gov.au</li>
+    </ul>
+
+    <h2 style="margin-top:36px">13. Changes to this policy</h2>
+    <p>We review this policy at least once a year, and whenever our practices or the law change. The current version is always on our website, and a free printed copy is available at reception.</p>
+    <p>This version takes effect on <span class="ph">[date of publication]</span>.</p>
+  </div>
+</section>
+
+<!-- ============================= TERMS OF USE ============================= -->
+<section class="page" data-route="terms" hidden>
+  <div class="wrap lede">
+    <p class="eyebrow">Using this website</p>
+    <h1>Terms of use</h1>
+
+    <h2 style="margin-top:36px">1. About these terms</h2>
+    <p>These terms apply when you use wycheproofmedicalcentre.com.au (the website), and explain how we bill for our services.</p>
+    <p>The website and the practice are run by Jo-aden Pty Ltd (ABN 33 625 387 608), trading as Wycheproof Medical Centre. In these terms, "we", "us" and "our" mean Jo-aden Pty Ltd and the practice.</p>
+    <p>By using the website you agree to these terms and to our <a href="#/privacy">Privacy policy</a>. If you do not agree, please do not use the website.</p>
+
+    <h2 style="margin-top:36px">2. Emergencies and medical information</h2>
+    <p><strong>In an emergency, call <span class="num">000</span>.</strong> Do not use the website, its forms or email for anything urgent.</p>
+    <p>When we are closed, ring <span class="num">000</span> for an emergency, or contact Wycheproof Urgent Care Clinic on <span class="num">03 5478 0700</span>.</p>
+    <p>Information on the website is general. It is not medical advice and does not replace a consultation with a doctor who knows your history. We keep it accurate and current, but details such as hours, services and Medicare rules change, so ring us to check before you rely on them.</p>
+
+    <h2 style="margin-top:36px">3. Appointment requests and online enquiries</h2>
+    <p>An online appointment request is a request, not a confirmed booking. Reception rings you to confirm, usually within 30 minutes during opening hours, 9:00am to 5:30pm Monday to Friday. Requests sent after hours are answered on the next business day.</p>
+    <ul>
+      <li>Forms and email are not monitored for clinical or urgent matters. If it matters today, ring <span class="num">03 5493 7672</span>.</li>
+      <li>Give accurate details, including a phone number we can reach you on.</li>
+      <li>Only make a request for yourself, or for someone you are authorised to act for, such as your child or a person you care for.</li>
+      <li>If you cannot keep an appointment, ring us as early as you can so we can offer the time to someone else.</li>
+    </ul>
+
+    <h2 style="margin-top:36px">4. Fees and billing</h2>
+    <p>We bulk bill GP consultations and other GP services for every patient with a valid Medicare or DVA card, so you pay nothing for those services, in person or by telehealth, when Medicare's eligibility rules are met. Other services have the fees below.</p>
+    <div class="tablewrap" style="margin:20px 0 24px">
+      <table class="feetable">
+        <thead><tr><th>Service</th><th>What you pay</th></tr></thead>
+        <tbody>
+          <tr><td>GP consultations and other GP services</td><td>Nothing, bulk billed</td></tr>
+          <tr><td>Paperwork, forms and medicals (car and commercial driver, school, employment, rail safety, firearms and similar)</td><td><span class="num">$100</span>, by card or cash at the desk, paid once at the first of two appointments</td></tr>
+          <tr><td>Insurance medicals</td><td>Set by your doctor based on the time taken</td></tr>
+          <tr><td>WorkCover consultations</td><td>Billed to WorkSafe Victoria at their set rate</td></tr>
+          <tr><td>Echocardiogram (private cardiology service)</td><td><span class="num">$347.05</span> on the day. If eligible for a Medicare rebate of <span class="num">$231.05</span>, you pay <span class="num">$116.00</span> out of pocket</td></tr>
+          <tr><td>Therapeutic venesection appointment</td><td><span class="num">$180.00</span> on the day. If eligible for a Medicare rebate of <span class="num">$74.25</span>, you pay <span class="num">$105.75</span> out of pocket</td></tr>
+          <tr><td>Iron infusion appointment</td><td><span class="num">$180</span>, no Medicare rebate</td></tr>
+          <tr><td>Patients without a valid Medicare card, including overseas visitors</td><td>A private fee applies, paid in cash. Ask reception for the current fee</td></tr>
+          <tr><td>Transferring your records to or from this practice</td><td>Nothing</td></tr>
+          <tr><td>A copy of your own record</td><td>Nothing</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>We always tell you the cost of a service that is not bulk billed before we provide it, so you can decide whether to go ahead. Tell us beforehand if an employer or insurer is paying. Blood tests needed for paperwork may be charged separately by the pathology provider.</p>
+    <p>When we bulk bill, you assign your Medicare benefit to the doctor. We ask you to confirm this at each visit, or verbally for phone consultations.</p>
+
+    <h2 style="margin-top:36px">5. Telehealth</h2>
+    <p>We offer phone and video consultations to our regular patients. Video is preferred for care plans and health assessments, or when your doctor needs to see you and you cannot come in. For a video call, we text a link to your mobile through HotDoc or Coviu. Telehealth suits many problems but not all, and your doctor may ask you to come in if they need to examine you.</p>
+    <ul>
+      <li>Medicare covers telehealth consultations only in certain cases, usually when you have seen us in person in the past 12 months or are registered with us in MyMedicare. If Medicare will not cover a call, we tell you before it starts and offer a face to face appointment instead.</li>
+      <li>Be somewhere private for the call, and tell the doctor if someone else is with you.</li>
+      <li>We do not record phone or video consultations, unless you have agreed to an AI scribe being used.</li>
+      <li>In an emergency, hang up and call <span class="num">000</span>.</li>
+    </ul>
+
+    <h2 style="margin-top:36px">6. Links to other websites</h2>
+    <p>The website links to other organisations, such as East Wimmera Health Service and our feedback form provider. We do not control those websites and are not responsible for their content, accuracy or privacy practices. A link does not mean we endorse the site or its views.</p>
+
+    <h2 style="margin-top:36px">7. Intellectual property</h2>
+    <p>The website's content, including its text, logo, photographs and design, belongs to us or is used with permission. You may view, download and print it for your own personal use. You may not copy, republish or use it commercially without our written permission, which you can ask for at reception@wycheproofmedicalcentre.com.au.</p>
+
+    <h2 style="margin-top:36px">8. Acceptable use</h2>
+    <p>When you use the website, you must not:</p>
+    <ul>
+      <li>give false or misleading information, or make a request in someone else's name without their authority</li>
+      <li>use it for anything unlawful</li>
+      <li>upload or send viruses or other harmful code, or try to gain access to systems you are not authorised to use</li>
+      <li>copy, scrape or collect information from the website by automated means</li>
+      <li>send spam, or abusive or threatening messages to our staff</li>
+    </ul>
+
+    <h2 style="margin-top:36px">9. Availability and security</h2>
+    <p>We try to keep the website available and working, but we cannot promise it will always be available or free of errors.</p>
+    <p>No website or email is completely secure. Information you send online may be intercepted, so please do not send detailed medical information through the forms or by email. Take your own precautions against viruses when using any website.</p>
+
+    <h2 style="margin-top:36px">10. Our liability</h2>
+    <p>Nothing in these terms excludes or limits any right you have under the Australian Consumer Law that cannot lawfully be excluded or limited.</p>
+    <p>Subject to that, we are not liable for any loss arising from your use of, or reliance on, the general information on the website, or from the website being unavailable.</p>
+    <p>These terms do not change the care and duty our doctors and nurses owe you when they treat you.</p>
+
+    <h2 style="margin-top:36px">11. Privacy</h2>
+    <p>Any personal information you give us through the website is handled under our <a href="#/privacy">Privacy policy</a>, which explains what we collect, how we use and protect it, and how to see or correct it.</p>
+
+    <h2 style="margin-top:36px">12. Changes, governing law and contact</h2>
+    <p>We may update these terms from time to time. Changes take effect when they are published on the website, and continuing to use the website means you accept them.</p>
+    <p>These terms are governed by the laws of Victoria, Australia, and the courts of Victoria have jurisdiction over any dispute about them. If any part of these terms is found unenforceable, the rest still applies.</p>
+    <p><strong>Contact us</strong></p>
+    <ul>
+      <li>Wycheproof Medical Centre, 23 Grandview Street, Wycheproof VIC 3527</li>
+      <li>PO Box 5, Wycheproof VIC 3527</li>
+      <li>Phone <span class="num">03 5493 7672</span>, fax <span class="num">03 5493 7722</span></li>
+      <li>Email reception@wycheproofmedicalcentre.com.au</li>
+    </ul>
+    <p>These terms take effect on <span class="ph">[date of publication]</span>.</p>
+  </div>
+</section>
+
 <!-- ============================= WORK WITH US ============================= -->
 <section class="page" data-route="work-with-us" hidden>
   <div style="background:var(--green);color:#fff;padding:64px 0 56px">
@@ -1140,7 +1401,7 @@ footer .deflist span:last-child{color:#BFD2E8}
           <div class="field"><label for="ce">Email or phone</label><input id="ce" type="text" placeholder="How we reply"></div>
           <div class="field" style="grid-column:1/-1"><label for="cm">What is it about?</label><input id="cm" type="text" placeholder="Accounts, records, feedback, something else"></div>
         </div>
-        <p class="formnote" style="margin-top:20px">When you press send, your enquiry is emailed to reception through an online form service.</p>
+        <p class="formnote" style="margin-top:20px">When you press send, your enquiry is emailed to reception through an online form service. <a href="#/privacy">Privacy policy</a></p>
         <div class="hp" aria-hidden="true"><label for="hp2">Leave this empty</label><input id="hp2" type="text" tabindex="-1" autocomplete="off"></div>
         <button class="btn btn-primary btn-lg" id="contactsend">Send enquiry</button>
         <p class="formmsg" id="contactmsg" role="alert" hidden></p>
@@ -1198,7 +1459,7 @@ footer .deflist span:last-child{color:#BFD2E8}
         <h4>Practice information</h4>
         <a href="#/policies">Test results policy</a>
         <a href="#/policies">How we communicate with you</a>
-        <a href="#/policies">Your health information and privacy</a>
+        <a href="#/privacy">Your health information and privacy</a>
         <a href="#/policies">Feedback and complaints</a>
         <a href="#/policies">Interpreter services</a>
         <a href="#/ai-scribe">AI scribes and your consent</a>
@@ -1212,7 +1473,7 @@ footer .deflist span:last-child{color:#BFD2E8}
     </div>
     <div class="legal">
       <span>We acknowledge the Traditional Owners of the land on which we work.</span>
-      <span>Accessibility &middot; Privacy &middot; &copy; 2026 Wycheproof Medical Centre</span>
+      <span><a href="#/privacy" style="display:inline;padding:0;font-size:inherit;color:inherit;text-decoration:underline">Privacy policy</a> &middot; <a href="#/terms" style="display:inline;padding:0;font-size:inherit;color:inherit;text-decoration:underline">Terms of use</a> &middot; &copy; 2026 Wycheproof Medical Centre</span>
     </div>
   </div>
 </footer>
@@ -1229,7 +1490,7 @@ footer .deflist span:last-child{color:#BFD2E8}
     "after-hours":"After hours", services:"Our services",
     medicals:"Medicals and certificates", team:"Our team",
     "aged-care":"Aged care", "new-patients":"New patients", mymedicare:"MyMedicare",
-    policies:"Practice policies", "ai-scribe":"AI scribes and your consent", "work-with-us":"Work with us", contact:"Contact"
+    policies:"Practice policies", "ai-scribe":"AI scribes and your consent", privacy:"Privacy policy", terms:"Terms of use", "work-with-us":"Work with us", contact:"Contact"
   };
   function routeOf(){
     var h = (location.hash || "").replace(/^#\/?/, "");

@@ -10,8 +10,8 @@ clickable. Everything below is what a developer taking this over needs to know.
 ## What it is
 
 - `index.html` is the whole site. Styles and script are inline.
-- Thirteen pages: home, appointments, after hours, services, medicals, our team,
-  aged care, new patients, MyMedicare, practice policies, AI scribe, work with
+- Fifteen pages: home, appointments, after hours, services, medicals, our team,
+  aged care, new patients, MyMedicare, practice policies, AI scribe, privacy policy, terms of use, work with
   us, contact. The AI scribe page is linked from practice policies, new
   patients and the footer rather than the main menu.
 - Two webfonts from Google Fonts: Lexend for body text, Literata for headings.
