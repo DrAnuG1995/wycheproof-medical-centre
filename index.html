@@ -1435,7 +1435,7 @@ footer .deflist span:last-child{color:#BFD2E8}
     var label = btn.textContent;
     btn.disabled = true; btn.textContent = "Sending";
     msg.hidden = true;
-    var body = { _subject: subject, _gotcha: val(hpId) };
+    var body = { subject: subject, _gotcha: val(hpId) };
     Object.keys(fields).forEach(function(k){ body[k] = fields[k]; });
     function failed(){
       btn.disabled = false; btn.textContent = label;
