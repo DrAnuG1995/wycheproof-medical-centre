@@ -1521,14 +1521,31 @@ footer .deflist span:last-child{color:#BFD2E8}
 
   /* ---------------- open / closed ---------------- */
   (function(){
-    var now = new Date(), d = now.getDay(), mins = now.getHours()*60 + now.getMinutes();
+    /* Always work in the clinic's own time, not the visitor's device time, so a
+       patient in another state or overseas still sees the practice's real status. */
+    var d, mins;
+    try {
+      var parts = {};
+      new Intl.DateTimeFormat("en-AU", {
+        timeZone: "Australia/Melbourne", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+      }).formatToParts(new Date()).forEach(function(p){ parts[p.type] = p.value; });
+      d = {Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[parts.weekday];
+      mins = parseInt(parts.hour,10)*60 + parseInt(parts.minute,10);
+    } catch (e) { d = undefined; }
+    if (d === undefined || isNaN(mins)){
+      var now = new Date(); d = now.getDay(); mins = now.getHours()*60 + now.getMinutes();
+    }
     var open = d >= 1 && d <= 5 && mins >= 540 && mins < 1050; /* Mon-Fri 9:00-17:30 */
     var pill = document.getElementById("openpill"), label = document.getElementById("openlabel");
     if (!open){
       pill.classList.add("shut");
       label.textContent = (d === 0 || d === 6) ? "Closed for the weekend" : (mins < 540 ? "Closed, opens 9:00am" : "Closed for the day");
+      var next;
+      if (d >= 1 && d <= 5 && mins < 540) next = "today";
+      else if (d >= 1 && d <= 4) next = "tomorrow";
+      else next = "Monday";
       document.getElementById("hourstext").innerHTML =
-        'Next open <strong>' + (d >= 5 || d === 0 ? "Monday" : "tomorrow") + '</strong> at 9:00am &middot; ' +
+        'Next open <strong>' + next + '</strong> at 9:00am &middot; ' +
         'If you cannot wait, see <a href="#/after-hours">what to do after hours</a>';
     }
   })();
