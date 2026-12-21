@@ -1521,31 +1521,85 @@ footer .deflist span:last-child{color:#BFD2E8}
 
   /* ---------------- open / closed ---------------- */
   (function(){
+    /* Victorian public holidays, as gazetted at business.vic.gov.au. Dates that fall
+       on a weekend are left out, because weekends are already closed. This list needs
+       updating each year, and the AFL Grand Final Friday is set by the AFL and has to
+       be added once the date is announced. Melbourne Cup Day is the statewide holiday;
+       if Buloke Shire ever substitutes a local show day, change it here. */
+    var HOLIDAYS = {
+      "2026-12-25": "Christmas Day",
+      "2026-12-28": "the Boxing Day holiday",
+      "2027-01-01": "New Year's Day",
+      "2027-01-26": "Australia Day",
+      "2027-03-08": "Labour Day",
+      "2027-03-26": "Good Friday",
+      "2027-03-29": "Easter Monday",
+      "2027-06-14": "the King's Birthday",
+      "2027-11-02": "Melbourne Cup Day",
+      "2027-12-27": "the Christmas Day holiday",
+      "2027-12-28": "the Boxing Day holiday"
+    };
+
     /* Always work in the clinic's own time, not the visitor's device time, so a
        patient in another state or overseas still sees the practice's real status. */
-    var d, mins;
+    var d, mins, today;
     try {
       var parts = {};
       new Intl.DateTimeFormat("en-AU", {
-        timeZone: "Australia/Melbourne", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+        timeZone: "Australia/Melbourne", weekday: "short", year: "numeric",
+        month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23"
       }).formatToParts(new Date()).forEach(function(p){ parts[p.type] = p.value; });
       d = {Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[parts.weekday];
       mins = parseInt(parts.hour,10)*60 + parseInt(parts.minute,10);
+      today = new Date(Date.UTC(parseInt(parts.year,10), parseInt(parts.month,10)-1, parseInt(parts.day,10)));
     } catch (e) { d = undefined; }
-    if (d === undefined || isNaN(mins)){
-      var now = new Date(); d = now.getDay(); mins = now.getHours()*60 + now.getMinutes();
+    if (d === undefined || isNaN(mins) || !today){
+      var now = new Date();
+      d = now.getDay(); mins = now.getHours()*60 + now.getMinutes();
+      today = new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()));
     }
-    var open = d >= 1 && d <= 5 && mins >= 540 && mins < 1050; /* Mon-Fri 9:00-17:30 */
+
+    function key(dt){
+      return dt.getUTCFullYear() + "-" +
+             ("0" + (dt.getUTCMonth()+1)).slice(-2) + "-" +
+             ("0" + dt.getUTCDate()).slice(-2);
+    }
+    function trading(dt){
+      var wd = dt.getUTCDay();
+      return wd >= 1 && wd <= 5 && !HOLIDAYS[key(dt)];
+    }
+
+    var openToday = trading(today);
+    var open = openToday && mins >= 540 && mins < 1050; /* Mon-Fri 9:00-17:30 */
     var pill = document.getElementById("openpill"), label = document.getElementById("openlabel");
+
     if (!open){
       pill.classList.add("shut");
-      label.textContent = (d === 0 || d === 6) ? "Closed for the weekend" : (mins < 540 ? "Closed, opens 9:00am" : "Closed for the day");
-      var next;
-      if (d >= 1 && d <= 5 && mins < 540) next = "today";
-      else if (d >= 1 && d <= 4) next = "tomorrow";
-      else next = "Monday";
+
+      var holiday = HOLIDAYS[key(today)];
+      if (holiday) label.textContent = "Closed for " + holiday;
+      else if (d === 0 || d === 6) label.textContent = "Closed for the weekend";
+      else if (mins < 540) label.textContent = "Closed, opens 9:00am";
+      else label.textContent = "Closed for the day";
+
+      /* Walk forward to the next day the practice is actually open, so a run of
+         public holidays never gets announced as "tomorrow". */
+      var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+      var MONTHS = ["January","February","March","April","May","June",
+                    "July","August","September","October","November","December"];
+      var when;
+      if (openToday && mins < 540) when = "today";
+      else {
+        var cursor = new Date(today.getTime()), step = 0;
+        do { cursor = new Date(cursor.getTime() + 86400000); step++; }
+        while (!trading(cursor) && step < 30);
+        if (step === 1) when = "tomorrow";
+        else if (step <= 7) when = DAYS[cursor.getUTCDay()];
+        else when = DAYS[cursor.getUTCDay()] + " " + cursor.getUTCDate() + " " + MONTHS[cursor.getUTCMonth()];
+      }
+
       document.getElementById("hourstext").innerHTML =
-        'Next open <strong>' + next + '</strong> at 9:00am &middot; ' +
+        'Next open <strong>' + when + '</strong> at 9:00am &middot; ' +
         'If you cannot wait, see <a href="#/after-hours">what to do after hours</a>';
     }
   })();
