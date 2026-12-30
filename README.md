@@ -53,7 +53,9 @@ real URL.** The markup inside each section can be lifted across as is.
    each. The Print button prints the form on its own. Heidi keeps no audio and
    deletes transcripts after 30 days; VoiceBox keeps a recording for up to six
    weeks. Keep the page and the privacy policy in step if either changes.
-4. **Map** on the contact page is still a placeholder box.
+4. **Online booking** opens the practice page on AutoMed Systems (clinic 16047).
+   The Book online buttons are in the header, home page, appointments page and
+   the bar at the bottom of phone screens. The request form is the backup.
 
 ## Things that are live logic, not static text
 
