@@ -92,9 +92,12 @@ a{overflow-wrap:anywhere}
 .hours .wrap{display:flex;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
 .pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;font-size:17px;font-weight:700;color:#fff;background:var(--green)}
 .pill.shut{background:var(--ink)}
-.ownerbar{background:var(--sky-tint);border-bottom:3px solid var(--sky)}
-.ownerbar .wrap{padding-top:14px;padding-bottom:14px}
-.ownerbar p{margin:0;max-width:none}
+.notice{width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;border:0;border-top:8px solid var(--sky);padding:30px 32px;background:var(--surface);color:var(--ink);box-shadow:0 18px 50px rgba(12,38,80,.35)}
+.notice::backdrop{background:rgba(12,38,80,.6)}
+.notice h2{font-size:30px;margin-bottom:14px}
+.notice .row{margin:22px 0 18px}
+.notice .emgline{margin:0;font-size:17px;color:var(--red);font-weight:700}
+@media (max-width:620px){.notice{padding:22px 20px}.notice h2{font-size:26px}.notice .btn{width:100%}}
 .quickbar{display:none}
 @media (max-width:760px){
   html{scroll-padding-bottom:84px}
@@ -310,11 +313,6 @@ footer .deflist span:last-child{color:#BFD2E8}
   </div>
 </div>
 
-<div class="ownerbar">
-  <div class="wrap">
-    <p><strong>Change of ownership.</strong> Dr Jo Folorunsho has taken over the practice, which is open to all patients, new and existing. <a href="#/new-patients">New patients</a></p>
-  </div>
-</div>
 
 <main id="main">
 
@@ -1187,7 +1185,7 @@ footer .deflist span:last-child{color:#BFD2E8}
       <li><strong>Online booking.</strong> Our Book online buttons open a booking page run by AutoMed Systems, which receives the details you enter there to make your booking with us. AutoMed Systems has its own privacy policy.</li>
       <li><strong>Appointment requests and enquiries.</strong> The forms collect your name, date of birth, phone number, preferred times and anything you write. Formspree, a United States company, receives them and emails them to reception so we can ring you back. Please do not include detailed medical information.</li>
       <li><strong>Feedback form.</strong> The feedback QR code and button open a form run by Practice Hub. You do not have to give your name.</li>
-      <li><strong>Cookies and analytics.</strong> The website does not use advertising cookies, tracking pixels or analytics.</li>
+      <li><strong>Cookies and analytics.</strong> The website does not use advertising cookies, tracking pixels or analytics. If you close our change of ownership notice, your own device remembers that so it does not show again. Nothing is sent to us.</li>
       <li><strong>Fonts.</strong> Our fonts load from Google Fonts, so Google receives your device's IP address when a page opens, as happens on most websites.</li>
       <li><strong>Map.</strong> Our contact page can show a Google map, but only if you choose to open it. Until you do, nothing about your visit is sent to Google beyond the fonts described above.</li>
       <li><strong>Hosting.</strong> Our website host, Vercel, processes technical information such as your IP address and browser type to deliver the site and keep it secure, on servers that may be outside Australia.</li>
@@ -1516,6 +1514,17 @@ footer .deflist span:last-child{color:#BFD2E8}
     </div>
   </div>
 </footer>
+
+<dialog class="notice" id="ownernotice" aria-labelledby="ownertitle">
+  <h2 id="ownertitle">Change of ownership</h2>
+  <p>Dr Jo Folorunsho has taken over Wycheproof Medical Centre from Dr Ken Mulligan.</p>
+  <p><strong>We are open to all patients, new and existing.</strong> It is the same clinic, with the same records and the same phone number.</p>
+  <div class="row">
+    <button type="button" class="btn btn-primary" id="ownerclose">Close</button>
+    <a class="btn btn-ghost" href="https://automedsystems.com.au/ams/clinics/16047/wycheproof-medical-centre-wycheproof-35/doctors/loc/1">Book online</a>
+  </div>
+  <p class="emgline">In an emergency, call <span class="num">000</span>.</p>
+</dialog>
 
 <div class="quickbar" role="navigation" aria-label="Appointments">
   <a href="tel:+61354937672">Ring us</a>
@@ -1873,8 +1882,25 @@ footer .deflist span:last-child{color:#BFD2E8}
     if (host) host.parentNode.removeChild(host);
   });
 
+  /* ---------------- change of ownership pop-up ----------------
+     Shows once per visitor, on the home page only. To retire it, delete this
+     block and the ownernotice dialog above. */
+  function ownerNotice(){
+    var d = document.getElementById("ownernotice"), seen = false;
+    try { seen = localStorage.getItem("ownernotice") === "closed"; } catch (e) {}
+    if (seen || !d.showModal || routeOf() !== "home") return;
+    d.addEventListener("close", function(){
+      try { localStorage.setItem("ownernotice", "closed"); } catch (e) {}
+    });
+    d.addEventListener("click", function(e){ if (e.target === d) d.close(); });
+    document.getElementById("ownerclose").addEventListener("click", function(){ d.close(); });
+    d.querySelector("a").addEventListener("click", function(){ d.close(); });
+    d.showModal();
+  }
+
   /* ---------------- go ---------------- */
   if (!location.hash) location.hash = "#/home";
   show(routeOf(), false);
+  ownerNotice();
 })();
 </script>
