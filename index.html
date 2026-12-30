@@ -108,6 +108,16 @@ a{overflow-wrap:anywhere}
   body[data-page="appointments"]{padding-bottom:0}
   body[data-page="appointments"] .quickbar{display:none}
 }
+.feature{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--green);padding:36px 40px;margin-top:48px}
+.feature .split{margin-bottom:24px}
+.feature-fee{background:var(--green-tint);padding:24px 26px}
+.feature-fee p{margin:14px 0 0;font-size:17px}
+.feature-emg{border-left:4px solid var(--red);padding-left:16px;margin:0}
+.feature details{border-top:1px solid var(--line)}
+.feature summary{cursor:pointer;min-height:60px;padding:16px 0;font-weight:700;font-size:20px;color:var(--green)}
+.feature details ul,.feature details ol,.feature details p{max-width:76ch}
+.feature details .small{font-size:17px;color:var(--muted)}
+@media (max-width:620px){.feature{padding:24px 20px}.feature-fee{padding:20px}}
 .dot{width:12px;height:12px;border-radius:50%;background:#8FCBA3;display:inline-block}
 .pill.shut .dot{background:#CBC4B6}
 
@@ -659,7 +669,7 @@ footer .deflist span:last-child{color:#BFD2E8}
       <div class="card"><h3>Men's health</h3><ul style="margin:0;font-size:18px"><li>STI screening</li><li>Subcutaneous and intramuscular hormone injections, with a specialist recommendation</li></ul></div>
       <div class="card"><h3>Maternal and child health</h3><p>Pregnancy care shared with the hospital and your midwife, postnatal checks, and the early childhood checks and immunisations that go with them.</p></div>
       <div class="card"><h3>Point of care ultrasound</h3><p>Bedside ultrasound during your consultation to help sort out what is going on, which can save a trip to a larger centre. It does not replace a formal scan when one is needed.</p></div>
-      <div class="card"><p class="eyebrow" style="margin-bottom:10px">Coming soon</p><h3>Echocardiograms (heart ultrasound)</h3><p>We plan to offer echocardiograms at the clinic on two days in a row each month. Dates will be announced soon. A cardiac sonographer travels from Geelong to do the scan at the clinic, and a cardiologist reports on it. The service is there to help patients who need a heart scan while they wait to see their cardiologist.</p><h4 style="font-size:19px;margin:4px 0 8px">Why is there a fee when the clinic bulk bills?</h4><ul style="font-size:18px"><li><strong>Our bulk billing covers GP services.</strong> Your consultations with our doctors and nurses, and other GP services, are bulk billed, and that does not change.</li><li><strong>An echocardiogram is not a GP service.</strong> It is a specialist heart test, done by a cardiac sonographer and reported by a cardiologist. Medicare treats it separately from GP care, so it is not part of our bulk billing.</li><li><strong>The Medicare rebate does not cover the full cost.</strong> Bringing a cardiac sonographer from Geelong, the scanning equipment, and a cardiologist's report all cost more than Medicare pays. The fee covers the difference so the scan can be offered here.</li><li><strong>It saves you a long trip.</strong> Without this service, most patients would travel to a larger centre for the scan.</li><li><strong>You have a choice.</strong> You can have an echocardiogram elsewhere, such as at a hospital or imaging service in a larger town, where costs may be different. Your doctor can refer you wherever suits you.</li></ul><p>The fee is paid at reception on the day.</p><p><strong>You need a referral from your GP or specialist.</strong> Ask them whether a scan is right for you.</p><h4 style="font-size:19px;margin:4px 0 8px">When Medicare covers the scan</h4><ul style="font-size:18px"><li>Medicare covers a first heart scan once every 24 months, whether your GP or a specialist requests it.</li><li>If you need another scan within 24 months, Medicare usually only covers it when a specialist, such as your cardiologist, requests it for certain heart conditions.</li><li>For some patients with known heart valve problems, a GP in a rural area like Wycheproof can also request a repeat scan.</li><li>If Medicare does not cover your scan, the full fee of $347.05 applies and there is no rebate.</li></ul><div class="deflist" style="margin:0 0 16px"><div><span>Fee, paid on the day</span><span>$347.05</span></div><div><span>Medicare rebate, if eligible</span><span>$231.05</span></div><div style="border-bottom:0"><span>Your out-of-pocket cost</span><span>$116.00</span></div></div><h4 style="font-size:19px;margin:4px 0 8px">How the Medicare rebate works</h4><ol style="font-size:18px"><li>Your GP or specialist writes a referral for the scan. Medicare only pays a rebate when a doctor has requested it.</li><li>When you book, reception checks whether you are likely to be eligible and confirms the cost with you.</li><li>On the day, bring your Medicare card and pay the $347.05 fee.</li><li>Straight after you pay, reception lodges your Medicare claim for you, and you get refunded $231.05. You do not need to fill in a claim form.</li><li>Medicare pays the refund into the bank account it has on record for you. If Medicare does not have your bank details, add them through your Medicare online account in myGov or the Express Plus Medicare app before your appointment.</li><li>Your final out-of-pocket cost is $116.00.</li></ol><p style="font-size:17px;color:var(--muted)">The rebate is 85% of the Medicare schedule fee for this scan (MBS item 55126, schedule fee $271.80). Eligibility depends on who requests the scan, the reason for it, and whether you have had one in the last 24 months. If you are not eligible, the full fee applies and there is no rebate. Medicare amounts can change each July. Booking details will be confirmed soon.</p><p><strong>New or severe chest pain or breathlessness is an emergency. Call <span class="num">000</span>.</strong></p></div>
+      <div class="card"><h3>Echocardiograms (heart ultrasound)</h3><p><strong>Coming soon.</strong> Heart scans at the clinic, two days in a row each month. This is a private service with a fee, and you need a referral. <a href="#echo" data-jump>Fees and details</a></p></div>
       <div class="card"><h3>Children and school-age</h3><p>Newborn checks, immunisation, development, asthma, and adolescent health. Wycheproof P-12 College is up the road.</p></div>
       <div class="card"><h3>Farm and workplace injury</h3><p>Acute injuries, WorkCover certificates, and rehabilitation. We understand what a return-to-work plan means on a farm rather than in an office.</p></div>
       <div class="card"><h3>Procedures</h3><p>Minor skin excisions, cryotherapy, implant and Mirena insertion, and infusions with nursing support. Sessions are scheduled rather than done on the day, so ask when you book.</p></div>
@@ -684,6 +694,58 @@ footer .deflist span:last-child{color:#BFD2E8}
       <div class="card"><h3>Aged care</h3><p>Regular medical care for residents at Grandview Lodge. <a href="#/aged-care">More about this</a></p></div>
       <div class="card"><h3>Medicals and certificates</h3><p>Driver, employment, insurance and licence medicals. <a href="#/medicals">Fees and what to bring</a></p></div>
     </div>
+
+    <section class="feature" id="echo" aria-labelledby="echotitle">
+      <p class="eyebrow">Coming soon</p>
+      <h2 id="echotitle">Echocardiograms (heart ultrasound)</h2>
+      <div class="split">
+        <div>
+          <p>We plan to offer echocardiograms at the clinic on two days in a row each month. Dates will be announced soon. A cardiac sonographer travels from Geelong to do the scan at the clinic, and a cardiologist reports on it. The service is there to help patients who need a heart scan while they wait to see their cardiologist.</p>
+          <p><strong>You need a referral from your GP or specialist.</strong> Ask them whether a scan is right for you.</p>
+          <p class="feature-emg"><strong>New or severe chest pain or breathlessness is an emergency. Call <span class="num">000</span>.</strong></p>
+        </div>
+        <div class="feature-fee">
+          <h3>What it costs</h3>
+          <div class="deflist">
+            <div><span>Fee, paid on the day</span><span>$347.05</span></div>
+            <div><span>Medicare rebate, if eligible</span><span>$231.05</span></div>
+            <div style="border-bottom:0"><span>Your out-of-pocket cost</span><span>$116.00</span></div>
+          </div>
+          <p>Paid at reception on the day. If Medicare does not cover your scan, the full fee applies and there is no rebate.</p>
+        </div>
+      </div>
+      <details>
+        <summary>Why is there a fee when the clinic bulk bills?</summary>
+        <ul>
+          <li><strong>Our bulk billing covers GP services.</strong> Your consultations with our doctors and nurses, and other GP services, are bulk billed, and that does not change.</li>
+          <li><strong>An echocardiogram is not a GP service.</strong> It is a specialist heart test, done by a cardiac sonographer and reported by a cardiologist. Medicare treats it separately from GP care, so it is not part of our bulk billing.</li>
+          <li><strong>The Medicare rebate does not cover the full cost.</strong> Bringing a cardiac sonographer from Geelong, the scanning equipment, and a cardiologist's report all cost more than Medicare pays. The fee covers the difference so the scan can be offered here.</li>
+          <li><strong>It saves you a long trip.</strong> Without this service, most patients would travel to a larger centre for the scan.</li>
+          <li><strong>You have a choice.</strong> You can have an echocardiogram elsewhere, such as at a hospital or imaging service in a larger town, where costs may be different. Your doctor can refer you wherever suits you.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>When does Medicare cover the scan?</summary>
+        <ul>
+          <li>Medicare covers a first heart scan once every 24 months, whether your GP or a specialist requests it.</li>
+          <li>If you need another scan within 24 months, Medicare usually only covers it when a specialist, such as your cardiologist, requests it for certain heart conditions.</li>
+          <li>For some patients with known heart valve problems, a GP in a rural area like Wycheproof can also request a repeat scan.</li>
+          <li>If Medicare does not cover your scan, the full fee of $347.05 applies and there is no rebate.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>How does the Medicare rebate work?</summary>
+        <ol>
+          <li>Your GP or specialist writes a referral for the scan. Medicare only pays a rebate when a doctor has requested it.</li>
+          <li>When you book, reception checks whether you are likely to be eligible and confirms the cost with you.</li>
+          <li>On the day, bring your Medicare card and pay the $347.05 fee.</li>
+          <li>Straight after you pay, reception lodges your Medicare claim for you, and you get refunded $231.05. You do not need to fill in a claim form.</li>
+          <li>Medicare pays the refund into the bank account it has on record for you. If Medicare does not have your bank details, add them through your Medicare online account in myGov or the Express Plus Medicare app before your appointment.</li>
+          <li>Your final out-of-pocket cost is $116.00.</li>
+        </ol>
+        <p class="small">The rebate is 85% of the Medicare schedule fee for this scan (MBS item 55126, schedule fee $271.80). Eligibility depends on who requests the scan, the reason for it, and whether you have had one in the last 24 months. Medicare amounts can change each July. Booking details will be confirmed soon.</p>
+      </details>
+    </section>
   </div>
 </section>
 
