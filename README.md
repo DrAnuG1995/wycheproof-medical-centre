@@ -94,7 +94,7 @@ yet. Search the file for `class="ph"` to find them all. As at handover:
 ## Facts to verify before this goes live
 
 - The urgent care number, 03 5478 0700, has not been independently confirmed.
-- The practice has changed ownership to Dr Folorunsho. Confirm the phone number,
+- The practice changed ownership on 7 December 2026. Confirm the phone number,
   fax and practice name all transfer, because the entire site assumes they do.
 
 ## Licence and ownership
