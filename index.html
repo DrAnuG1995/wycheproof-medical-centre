@@ -113,6 +113,9 @@ a{overflow-wrap:anywhere}
 .feature-fee{background:var(--green-tint);padding:24px 26px}
 .feature-fee p{margin:14px 0 0;font-size:17px}
 .feature-emg{border-left:4px solid var(--red);padding-left:16px;margin:0}
+.feature ol{padding-left:24px}
+.feature ol li{margin-bottom:12px}
+.feature > .split:last-child{margin-bottom:0}
 .feature details{border-top:1px solid var(--line)}
 .feature summary{cursor:pointer;min-height:60px;padding:16px 0;font-weight:700;font-size:20px;color:var(--green)}
 .feature details ul,.feature details ol,.feature details p{max-width:76ch}
@@ -674,22 +677,8 @@ footer .deflist span:last-child{color:#BFD2E8}
       <div class="card"><h3>Farm and workplace injury</h3><p>Acute injuries, WorkCover certificates, and rehabilitation. We understand what a return-to-work plan means on a farm rather than in an office.</p></div>
       <div class="card"><h3>Procedures</h3><p>Minor skin excisions, cryotherapy, implant and Mirena insertion, and infusions with nursing support. Sessions are scheduled rather than done on the day, so ask when you book.</p></div>
       <div class="card"><h3>Immunisation</h3><ul style="margin:0;font-size:18px"><li>Routine vaccinations under the National Immunisation Program</li><li>Travel vaccinations</li></ul></div>
-      <div class="card"><h3>Infusions</h3><p>Given at the clinic by a registered nurse, with monitoring throughout. Book through reception on <a href="tel:+61354937672"><span class="num">03 5493 7672</span></a>.</p><ul style="margin:10px 0 16px;font-size:18px"><li>Iron infusions</li><li>Other specialised medication infusions</li></ul>
-        <h4 style="font-size:19px;margin:0 0 8px">Iron infusions: how it works</h4>
-        <ol style="font-size:18px">
-          <li><strong>Consultation, bulk billed.</strong> Your doctor assesses you and, if an infusion is right for you, gives you a prescription to fill at a pharmacy.</li>
-          <li><strong>Infusion appointment, on a separate day.</strong> Ring reception to book it. Bring your iron medicine from the pharmacy. A registered nurse gives the infusion at the clinic and monitors you during it and for about 30 minutes afterwards. Allow about an hour.</li>
-        </ol>
-        <div class="deflist" style="margin:0 0 12px"><div><span>Infusion appointment, out of pocket</span><span>$100</span></div><div style="border-bottom:0"><span>Medicare rebate</span><span>None</span></div></div>
-        <p style="font-size:17px;color:var(--muted)">There is no Medicare item for giving an iron infusion, so the infusion appointment is privately billed. If you need to see a doctor about anything else on the day, that consultation is bulk billed.</p></div>
-      <div class="card"><h3>Therapeutic venesection</h3><p>Removing blood to treat conditions such as haemochromatosis, where the body stores too much iron.</p>
-        <h4 style="font-size:19px;margin:0 0 8px">How it works</h4>
-        <ol style="font-size:18px">
-          <li><strong>Consultation, bulk billed.</strong> Your doctor reviews you and arranges the venesection.</li>
-          <li><strong>Venesection appointment, on a separate day.</strong> Bring your Medicare or DVA card. If Medicare covers your condition, we bill Medicare or DVA directly and you pay nothing. Drink plenty of water beforehand and eat as normal. Allow about an hour.</li>
-        </ol>
-        <div class="deflist" style="margin:0 0 12px"><div style="border-bottom:0"><span>What you pay, if covered</span><span>Nothing, bulk billed</span></div></div>
-        <p style="font-size:17px;color:var(--muted)">Medicare covers venesection only for haemochromatosis, polycythaemia vera or porphyria cutanea tarda, for patients with a valid Medicare or DVA card. If your doctor recommends it for another reason, ask reception about it before you book. If you need to see a doctor about anything else on the day, that consultation is bulk billed.</p></div>
+      <div class="card"><h3>Infusions</h3><p>Given at the clinic by a registered nurse, with monitoring throughout. Iron infusions, and other specialised medication infusions. Book through reception. <a href="#infusions" data-jump>Iron infusion steps and fee</a></p></div>
+      <div class="card"><h3>Therapeutic venesection</h3><p>Removing blood to treat conditions such as haemochromatosis. Bulk billed for the conditions Medicare covers. <a href="#venesection" data-jump>How it works</a></p></div>
       <div class="card"><h3>Preventive health</h3><ul style="margin:0;font-size:18px"><li>Chronic disease care plans</li><li>Mental health plans</li><li>Health assessments</li><li>Home medicines review</li><li>Home visits by a registered nurse, for specific requirements only</li></ul></div>
       <div class="card"><h3>Aged care</h3><p>Regular medical care for residents at Grandview Lodge. <a href="#/aged-care">More about this</a></p></div>
       <div class="card"><h3>Medicals and certificates</h3><p>Driver, employment, insurance and licence medicals. <a href="#/medicals">Fees and what to bring</a></p></div>
@@ -745,6 +734,49 @@ footer .deflist span:last-child{color:#BFD2E8}
         </ol>
         <p class="small">The rebate is 85% of the Medicare schedule fee for this scan (MBS item 55126, schedule fee $271.80). Eligibility depends on who requests the scan, the reason for it, and whether you have had one in the last 24 months. Medicare amounts can change each July. Booking details will be confirmed soon.</p>
       </details>
+    </section>
+
+    <section class="feature" id="infusions" aria-labelledby="inftitle">
+      <h2 id="inftitle">Iron infusions</h2>
+      <div class="split">
+        <div>
+          <p>Given at the clinic by a registered nurse, with monitoring throughout. Book through reception on <a href="tel:+61354937672"><span class="num">03 5493 7672</span></a>.</p>
+          <ol>
+            <li><strong>Consultation, bulk billed.</strong> Your doctor assesses you and, if an infusion is right for you, gives you a prescription to fill at a pharmacy.</li>
+            <li><strong>Infusion appointment, on a separate day.</strong> Ring reception to book it. Bring your iron medicine from the pharmacy. A registered nurse gives the infusion at the clinic and monitors you during it and for about 30 minutes afterwards. Allow about an hour.</li>
+          </ol>
+        </div>
+        <div class="feature-fee">
+          <h3>What it costs</h3>
+          <div class="deflist">
+            <div><span>Consultation</span><span>Bulk billed</span></div>
+            <div><span>Infusion appointment, out of pocket</span><span>$100</span></div>
+            <div style="border-bottom:0"><span>Medicare rebate</span><span>None</span></div>
+          </div>
+          <p>There is no Medicare item for giving an iron infusion, so the infusion appointment is privately billed. If you need to see a doctor about anything else on the day, that consultation is bulk billed.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature" id="venesection" aria-labelledby="ventitle">
+      <h2 id="ventitle">Therapeutic venesection</h2>
+      <div class="split">
+        <div>
+          <p>Removing blood to treat conditions such as haemochromatosis, where the body stores too much iron.</p>
+          <ol>
+            <li><strong>Consultation, bulk billed.</strong> Your doctor reviews you and arranges the venesection.</li>
+            <li><strong>Venesection appointment, on a separate day.</strong> Bring your Medicare or DVA card. If Medicare covers your condition, we bill Medicare or DVA directly and you pay nothing. Drink plenty of water beforehand and eat as normal. Allow about an hour.</li>
+          </ol>
+        </div>
+        <div class="feature-fee">
+          <h3>What it costs</h3>
+          <div class="deflist">
+            <div><span>Consultation</span><span>Bulk billed</span></div>
+            <div style="border-bottom:0"><span>Venesection, if covered</span><span>Nothing, bulk billed</span></div>
+          </div>
+          <p>Medicare covers venesection only for haemochromatosis, polycythaemia vera or porphyria cutanea tarda, for patients with a valid Medicare or DVA card. If your doctor recommends it for another reason, ask reception about it before you book. If you need to see a doctor about anything else on the day, that consultation is bulk billed.</p>
+        </div>
+      </div>
     </section>
   </div>
 </section>
