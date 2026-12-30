@@ -92,6 +92,16 @@ a{overflow-wrap:anywhere}
 .ownerbar{background:var(--sky-tint);border-bottom:3px solid var(--sky)}
 .ownerbar .wrap{padding-top:14px;padding-bottom:14px}
 .ownerbar p{margin:0;max-width:none}
+.quickbar{display:none}
+@media (max-width:760px){
+  html{scroll-padding-bottom:84px}
+  body{padding-bottom:72px}
+  .quickbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:2px solid var(--green);padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px))}
+  .quickbar a{flex:1;min-height:52px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:18px;text-decoration:none;border:2px solid var(--green);color:var(--green);background:var(--surface);line-height:1.2;padding:4px 8px}
+  .quickbar a+a{background:var(--green);color:#fff}
+  body[data-page="appointments"]{padding-bottom:0}
+  body[data-page="appointments"] .quickbar{display:none}
+}
 .dot{width:12px;height:12px;border-radius:50%;background:#8FCBA3;display:inline-block}
 .pill.shut .dot{background:#CBC4B6}
 
@@ -318,7 +328,7 @@ footer .deflist span:last-child{color:#BFD2E8}
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
             Ring to book &middot; <span style="color:#fff"><span class="num">03 5493 7672</span></span>
           </a>
-          <a class="btn btn-ghost btn-lg" href="#/appointments">Request an appointment online</a>
+          <a class="btn btn-primary btn-lg" href="#/appointments">Request an appointment online</a>
         </div>
         <p style="margin-top:20px;font-size:18px;color:var(--muted)">Ringing is quickest. You will have a time before you hang up. Online requests are not confirmed bookings; reception rings you back, usually within 30 minutes while we are open, or first thing the next working day if you send it after we close.</p>
       </div>
@@ -408,13 +418,14 @@ footer .deflist span:last-child{color:#BFD2E8}
         <p class="eyebrow" style="color:var(--wheat-pale);margin-bottom:12px">Fastest &middot; confirmed on the spot</p>
         <h2 style="color:#fff;font-size:30px;margin-bottom:10px">Ring the clinic</h2>
         <p style="color:#CBDCEF">Someone is at the desk 9:00am to 5:30pm, Monday to Friday. You will walk away knowing your time.</p>
-        <div style="font-family:Literata,Georgia,serif;font-size:32px;font-weight:700"><span class="num">03 5493 7672</span></div>
+        <a href="tel:+61354937672" style="display:inline-block;padding:8px 0;color:#fff;font-family:Literata,Georgia,serif;font-size:32px;font-weight:700"><span class="num">03 5493 7672</span></a>
       </div>
       <div style="background:var(--surface);border:3px solid var(--ink);padding:30px 32px">
         <p class="eyebrow" style="margin-bottom:12px">Any hour &middot; we ring you back</p>
         <h2 style="font-size:30px;margin-bottom:10px">Send a request</h2>
         <p>Tell us what you need and when suits. Reception rings you back to settle a time, <strong>usually within 30 minutes</strong> while we are open. Send it after we close and we will ring first thing the next working day.</p>
         <p style="margin:0;font-weight:700;color:var(--red)">This is a request, not a booking. Nothing is held until we call.</p>
+        <a class="btn btn-primary btn-lg" style="width:100%;margin-top:20px" href="#steps" data-jump>Start your request</a>
       </div>
     </div>
 
@@ -541,7 +552,7 @@ footer .deflist span:last-child{color:#BFD2E8}
         <div class="ondark" style="background:var(--green);color:#fff;padding:26px">
           <h3 style="color:#fff;font-family:Literata,Georgia,serif;font-size:23px;letter-spacing:-0.01em;text-transform:none;margin-bottom:10px">Rather just ring?</h3>
           <p style="color:#CBDCEF">It is quicker, and you will have a confirmed time before you hang up. There is always someone at the desk 9:00am to 5:30pm, Monday to Friday.</p>
-          <div style="font-family:Literata,Georgia,serif;font-size:28px;font-weight:700"><span class="num">03 5493 7672</span></div>
+          <a href="tel:+61354937672" style="display:inline-block;padding:8px 0;color:#fff;font-family:Literata,Georgia,serif;font-size:28px;font-weight:700"><span class="num">03 5493 7672</span></a>
         </div>
         <div class="card">
           <h3>Telehealth by phone or video</h3>
@@ -1462,6 +1473,7 @@ footer .deflist span:last-child{color:#BFD2E8}
         </div>
         <p style="color:#BFD2E8">23 Grandview Street<br>Wycheproof VIC 3527</p>
         <div class="tel"><span class="num">03 5493 7672</span></div>
+        <p style="color:#BFD2E8;margin:12px 0 0">Accredited against the RACGP Standards for general practices.</p>
       </div>
       <div>
         <h4>Opening hours</h4>
@@ -1494,6 +1506,11 @@ footer .deflist span:last-child{color:#BFD2E8}
   </div>
 </footer>
 
+<div class="quickbar" role="navigation" aria-label="Appointments">
+  <a href="tel:+61354937672">Ring us</a>
+  <a href="#/appointments">Request online</a>
+</div>
+
 <script>
 (function(){
   "use strict";
@@ -1521,6 +1538,7 @@ footer .deflist span:last-child{color:#BFD2E8}
     document.title = route === "home" ? titles.home : titles[route] + ", Wycheproof Medical Centre";
     document.getElementById("nav").classList.remove("open");
     document.getElementById("navtoggle").setAttribute("aria-expanded","false");
+    document.body.setAttribute("data-page", route);
     if (scroll) window.scrollTo(0,0);
   }
   window.addEventListener("hashchange", function(){ show(routeOf(), true); });
@@ -1822,6 +1840,8 @@ footer .deflist span:last-child{color:#BFD2E8}
       e.preventDefault();
       var el = document.getElementById(a.getAttribute("href").slice(1));
       el.scrollIntoView({block:"start"});
+      el.setAttribute("tabindex","-1");
+      el.focus({preventScroll:true});
     });
   });
   /* Print a copy of the form on its own, so nothing else on the page prints. */
