@@ -9,7 +9,9 @@ clickable. Everything below is what a developer taking this over needs to know.
 
 ## What it is
 
-- `index.html` is the whole site. Styles and script are inline.
+- `index.html` is the whole site. Styles and script are inline. The only other
+  files it uses are `favicon.png` and `apple-touch-icon.png`, copies of the logo
+  for browser tabs, search results and phone home screens.
 - Fifteen pages: home, appointments, after hours, services, medicals, our team,
   aged care, new patients, MyMedicare, practice policies, AI scribe, privacy policy, terms of use, work with
   us, contact. The AI scribe page is linked from practice policies, new
