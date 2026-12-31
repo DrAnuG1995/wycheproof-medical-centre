@@ -121,6 +121,8 @@ a{overflow-wrap:anywhere}
 .feature details ul,.feature details ol,.feature details p{max-width:76ch}
 .feature details .small{font-size:17px;color:var(--muted)}
 @media (max-width:620px){.feature{padding:24px 20px}.feature-fee{padding:20px}}
+.feelist{max-width:none}
+.feelist li{margin-bottom:10px;max-width:80ch}
 .dot{width:12px;height:12px;border-radius:50%;background:#8FCBA3;display:inline-block}
 .pill.shut .dot{background:#CBC4B6}
 
@@ -811,8 +813,17 @@ footer .deflist span:last-child{color:#BFD2E8}
   </div>
 
   <div class="band">
-    <div class="wrap grid g3">
-      <div><h3>Paperwork and forms</h3><p style="margin:0">There is no private charge for car licence and VicRoads renewal medicals. They are bulk billed with a valid Medicare or DVA card. Please book a double appointment (30 minutes). There is no charge for school forms. Commercial driver, rail safety and pre-employment medicals, and firearms and other certificates, are <strong><span class="num">$100</span> out of pocket</strong>, paid once at the first appointment and covering both visits. Medicare does not cover these, so there is no rebate. Card or cash at the desk, and tell us beforehand if your employer is paying. Insurance medical fees are set by your doctor based on the time taken. Blood tests needed for paperwork may not be covered by Medicare, so the pathology provider may charge you a separate fee. WorkCover is billed to WorkSafe at their set rate. Transferring your records is free.</p></div>
+    <div class="wrap grid g2">
+      <div style="grid-column:1/-1"><h3>Paperwork and forms: what you pay</h3>
+        <ul class="feelist">
+          <li><strong>Car licence and VicRoads renewals:</strong> no private charge. Bulk billed with a valid Medicare or DVA card. Please book a double appointment (30 minutes).</li>
+          <li><strong>School forms:</strong> no charge.</li>
+          <li><strong>Commercial driver, rail safety and pre-employment medicals, firearms and other certificates:</strong> <span class="num">$100</span> out of pocket, paid once at the first appointment and covering both visits. Medicare does not cover these, so there is no rebate.</li>
+          <li><strong>Insurance medicals:</strong> set by your doctor based on the time taken.</li>
+          <li><strong>WorkCover:</strong> billed to WorkSafe at their set rate.</li>
+          <li><strong>Transferring your records:</strong> free.</li>
+        </ul>
+        <p style="margin:0">Pay by card or cash at the desk, and tell us beforehand if your employer is paying. Blood tests needed for paperwork may not be covered by Medicare, so the pathology provider may charge you a separate fee.</p></div>
       <div><h3>You do not have to be our patient</h3><p style="margin:0">We do medicals for people from anywhere, and plenty of people drive in from across the district because it beats the trip to a larger centre.</p></div>
       <div><h3>Harvest gets busy</h3><p style="margin:0">If your licence is up for renewal around November to January, book early. We keep some slots aside but they go.</p></div>
     </div>
